@@ -1,3 +1,52 @@
+# v00-10
+
+* 2026-12-02 Juraj Smiesko ([PR#181](https://github.com/key4hep/k4SimDelphes/pull/181))
+  - `k4simdelphesalg_pythia.py`: write the `EventHeader` with `HepMCToEDMConverter`.
+  - Add a test that the generator event weights and their names reach the output.
+
+* 2026-11-30 David ([PR#179](https://github.com/key4hep/k4SimDelphes/pull/179))
+  - Set mother/daughter indices correctly on the Delphes input in convertToDelphesArrays
+  - Make the MCParticle parent / daughter relations consistent in the output converter
+
+* 2026-11-27 Thomas Madlener ([PR#182](https://github.com/key4hep/k4SimDelphes/pull/182))
+  - Make sure that podio version is properly enforced
+
+* 2026-11-19 Juan Miguel Carceller ([PR#180](https://github.com/key4hep/k4SimDelphes/pull/180))
+  - Support Pythia 8.318 in the standalone reader and jet-matching test while retaining compatibility with older Pythia 8 releases.
+
+* 2026-11-19 Thomas Madlener ([PR#168](https://github.com/key4hep/k4SimDelphes/pull/168))
+  - Require at least podio v01-10 to build to document actual requirements
+
+* 2026-11-18 Juan Miguel Carceller ([PR#178](https://github.com/key4hep/k4SimDelphes/pull/178))
+  - Put the file-local helpers in `DelphesEDM4HepConverter.cc` and in the converter comparison test in unnamed namespaces so that they are not exported.
+
+* 2026-11-13 David ([PR#172](https://github.com/key4hep/k4SimDelphes/pull/172))
+  - Correct units problem in Gaudi-based Delphes workflow -  convert MCParticle time from ns to mm/c in convertToDelphesArrays
+
+* 2026-11-12 David ([PR#175](https://github.com/key4hep/k4SimDelphes/pull/175))
+  - Avoid NaN photon position errors for clusters without a position
+
+* 2026-11-12 David ([PR#174](https://github.com/key4hep/k4SimDelphes/pull/174))
+  - Drop superfluous `Particle` collection from the framework output config
+
+* 2026-11-12 David ([PR#171](https://github.com/key4hep/k4SimDelphes/pull/171))
+  - Fix empty RecoMCLink collection in k4SimDelphesAlg
+
+* 2026-11-11 David ([PR#170](https://github.com/key4hep/k4SimDelphes/pull/170))
+  - Fix a segmentation fault on the first event in DelphesPythia8EvtGen_EDM4HEP and DelphesPythia8EvtGen_EDM4HEP_k4Interface by creating the missing Event branch in the Pythia8+EvtGen readers.
+
+* 2026-11-11 David ([PR#169](https://github.com/key4hep/k4SimDelphes/pull/169))
+  - Fix --rntuple flag for Delphes edm4hep writer
+
+* 2026-11-10 Juraj Smiesko ([PR#167](https://github.com/key4hep/k4SimDelphes/pull/167))
+  - Record GeneratorRandomSeed/SimulationRandomSeed (edm4hep::labels) in the output file metadata.
+
+* 2026-11-09 David ([PR#165](https://github.com/key4hep/k4SimDelphes/pull/165))
+  - allow compression level of edm4hep root output to be configured (and make it zstd-5). **This will require podio > 1.9**
+
+* 2026-11-03 Juan Miguel Carceller ([PR#166](https://github.com/key4hep/k4SimDelphes/pull/166))
+  - Initialize install directories before setting the install RPATH.
+
 # v00-09
 
 * 2026-09-30 David ([PR#162](https://github.com/key4hep/k4SimDelphes/pull/162))
